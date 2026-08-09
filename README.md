@@ -1,5 +1,7 @@
 # safe-delete-skill
 
+该skill源于codex在没备份的情况下误删了我的项目源码。。。
+
 一个跨平台 Agent Skill（Claude Code / opencode 通用）：**把"删除"从高风险操作变成可追溯的安全流程**。
 
 核心机制：agent 永不直接执行删除命令（`rm` / `Remove-Item` 等），需要"删除"文件时一律 `mv` 至项目根目录的 `trash/` 回收文件夹，配合自动 git 提交与任务结束时的回收区审查，让每一次"删除"都可恢复、可审查。
